@@ -1,0 +1,26 @@
+CaseID,Suspect drug,Reaction,Seriousness classification,Final expectedness classification,Expedited ICH E2A reporting required,Reporting timeline assessment
+SYN-PV-005,Ciprofloxacin,Tendon pain,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-006,Sertraline,Dizziness,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-007,Omeprazole,Headache,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-008,Losartan,Fatigue,Non-serious,Unexpected,No – non-serious,No ICH E2A expedited serious- unexpected reporting timeline; routine reporting per applicable local requirements
+SYN-PV-009,Amoxicillin,Rash,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-010,Atorvastatin,Myalgia,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-011,Metformin,Nausea,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-012,Amlodipine,Peripheral oedema,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-013,Ciprofloxacin,Tendon pain,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-014,Sertraline,Dizziness,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-015,Omeprazole,Headache,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-016,Losartan,Fatigue,Non-serious,Unexpected,No – non-serious,No ICH E2A expedited serious- unexpected reporting timeline; routine reporting per applicable local requirements
+SYN-PV-017,Amoxicillin,Rash,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-018,Atorvastatin,Myalgia,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-019,Metformin,Nausea,Non-serious,Known,No – non-serious,No ICH E2A expedited serious- unexpected reporting timeline; routine reporting per applicable local requirements
+SYN-PV-020,Amlodipine,Peripheral oedema,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-021,Ciprofloxacin,Tendon pain,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-022,Sertraline,Dizziness,Non-serious,Known,No – non-serious,No ICH E2A expedited serious- unexpected reporting timeline; routine reporting per applicable local requirements
+SYN-PV-023,Omeprazole,Headache,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-024,Losartan,Fatigue,Serious,Unexpected,Yes,"15 calendar days (serious, unexpected; hospitalisation criterion)"
+SYN-PV-025,Amoxicillin,Rash,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-026,Atorvastatin,Myalgia,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-027,Metformin,Nausea,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
+SYN-PV-028,Amlodipine,Peripheral oedema,Non-serious,Known,No – non-serious,No ICH E2A expedited serious- unexpected reporting timeline; routine reporting per applicable local requirements
+SYN-PV-029,Ciprofloxacin,Tendon pain,Serious,Known,No – not unexpected,No ICH E2A expedited SUSAR timeline based on supplied expectedness; routine reporting per applicable local requirements
